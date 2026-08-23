@@ -135,8 +135,9 @@ interface StoreState {
   setEditor: (editor: 'none' | 'normal' | 'markdown' | 'html') => void;
   setInlineImages: (inlineImages: boolean) => void;
   setLoaded?: (loaded: boolean) => void;
-  setChars: (id: string, chars: number) => void;
+  setChars: (id: string, chars: number, charsWithMedia?: number) => void;
   chars: Record<string, number>;
+  charsWithMedia: Record<string, number>;
   // per channel, whether its links will be removed with its post settings
   setStripLinks: (id: string, stripLinks: boolean) => void;
   stripLinks: Record<string, boolean>;
@@ -165,6 +166,7 @@ const initialState = {
   global: [] as Values[],
   internal: [] as Internal[],
   chars: {},
+  charsWithMedia: {},
   stripLinks: {},
 };
 
@@ -644,11 +646,15 @@ export const useLaunchStore = create<StoreState>()((set) => ({
     set((state) => ({
       loaded,
     })),
-  setChars: (id: string, chars: number) =>
+  setChars: (id: string, chars: number, charsWithMedia?: number) =>
     set((state) => ({
       chars: {
         ...state.chars,
         [id]: chars,
+      },
+      charsWithMedia: {
+        ...state.charsWithMedia,
+        [id]: charsWithMedia ?? chars,
       },
     })),
   setStripLinks: (id: string, stripLinks: boolean) =>
