@@ -1184,5 +1184,14 @@
   "could_not_delete_account": "Could not delete your account",
   "go_to_dashboard": "Go to dashboard",
   "account_already_deleted": "This account has already been deleted.",
-  "reconnect_to_fix_note": "Reconnecting the channel is required to fix this for future posts, click this icon to reconnect."
+  "reconnect_to_fix_note": "Reconnecting the channel is required to fix this for future posts, click this icon to reconnect.",
+  "label_telegram_media_position": "Media position",
+  "label_telegram_media_top": "Media first, text under it (Telegram default)",
+  "label_telegram_media_bottom": "Text first, media under it",
+  "label_telegram_has_spoiler": "Hide the media behind a spoiler",
+  "label_telegram_protect_content": "Protect content: no forwarding and saving",
+  "label_telegram_disable_notification": "Send silently (no notification sound)",
+  "label_telegram_disable_link_preview": "Disable the link preview",
+  "telegram_preview_protected": "Protected content",
+  "telegram_preview_silent": "Silent"
 }
