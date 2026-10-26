@@ -1136,5 +1136,14 @@
   "review_ask_stop_title": "Stop asking me for a review?",
   "review_ask_stop_button": "Don't ask me again",
   "review_ask_stop_done": "Done, we won't ask you for a review again.",
-  "review_ask_link_invalid": "This link is not valid."
+  "review_ask_link_invalid": "This link is not valid.",
+  "label_telegram_media_position": "Media position",
+  "label_telegram_media_top": "Media first, text under it (Telegram default)",
+  "label_telegram_media_bottom": "Text first, media under it",
+  "label_telegram_has_spoiler": "Hide the media behind a spoiler",
+  "label_telegram_protect_content": "Protect content: no forwarding and saving",
+  "label_telegram_disable_notification": "Send silently (no notification sound)",
+  "label_telegram_disable_link_preview": "Disable the link preview",
+  "telegram_preview_protected": "Protected content",
+  "telegram_preview_silent": "Silent"
 }
