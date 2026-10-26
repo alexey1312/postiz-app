@@ -1150,5 +1150,14 @@
   "stop": "Stop",
   "tiktok_music_library_only": "Only trending tracks from TikTok's commercial music library can be attached here. Other TikTok sounds are not available.",
   "tiktok_music_preview_unavailable": "Preview unavailable",
-  "instagram_audio_preview_unavailable": "Preview unavailable"
+  "instagram_audio_preview_unavailable": "Preview unavailable",
+  "label_telegram_media_position": "Media position",
+  "label_telegram_media_top": "Media first, text under it (Telegram default)",
+  "label_telegram_media_bottom": "Text first, media under it",
+  "label_telegram_has_spoiler": "Hide the media behind a spoiler",
+  "label_telegram_protect_content": "Protect content: no forwarding and saving",
+  "label_telegram_disable_notification": "Send silently (no notification sound)",
+  "label_telegram_disable_link_preview": "Disable the link preview",
+  "telegram_preview_protected": "Protected content",
+  "telegram_preview_silent": "Silent"
 }
