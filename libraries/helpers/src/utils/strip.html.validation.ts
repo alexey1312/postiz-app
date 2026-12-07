@@ -349,7 +349,8 @@ export const convertSpoilers = (value: string) => {
   };
   rename(fragment);
 
-  return serialize(fragment);
+  // a new serialize drops the escapes of the attribute values
+  return escapeAttributes(serialize(fragment));
 };
 
 export const convertMention = (
